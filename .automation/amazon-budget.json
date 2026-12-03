@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "spent": 30,
+  "spent": 45,
   "runs": [
     {
       "day": "2026-12-01",
@@ -29,6 +29,20 @@
         "B0D9VWCHM8"
       ],
       "completedAt": "2026-12-02T13:08:16.489Z"
+    },
+    {
+      "day": "2026-12-03",
+      "status": "completed",
+      "chargedCredits": 15,
+      "checked": 11,
+      "unavailable": 1,
+      "rejected": 0,
+      "completedBatchKeys": [
+        "B09NRDXYP3,B096N8DN2H,B09471X83K,B0BFPDKN6R,B0D62QWN6M",
+        "B0CQYH6VLH,B08CCT5W77,B0CMXGG8XX,B0DK5CQPP8,B0FPG8RC3J",
+        "B0D9VWCHM8"
+      ],
+      "completedAt": "2026-12-03T17:21:15.845Z"
     }
   ]
 }
