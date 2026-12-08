@@ -213,6 +213,16 @@
         "listPrice": null,
         "seller": "BetterSub",
         "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B09NRDXYP3",
+        "checkedAt": "2026-12-08T04:27:52.122Z",
+        "price": 85.99,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "BetterSub",
+        "stockStatus": "in_stock"
       }
     ],
     "gc-epson": [
@@ -415,6 +425,16 @@
         "listPrice": null,
         "seller": null,
         "stockStatus": "unknown"
+      },
+      {
+        "asin": "B096N8DN2H",
+        "checkedAt": "2026-12-08T04:27:52.122Z",
+        "price": null,
+        "currency": null,
+        "priceStatus": "unavailable",
+        "listPrice": null,
+        "seller": null,
+        "stockStatus": "unknown"
       }
     ],
     "gc-buyounger": [
@@ -611,6 +631,16 @@
       {
         "asin": "B09471X83K",
         "checkedAt": "2026-12-06T22:23:39.891Z",
+        "price": 29.99,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "EVERSEAS TECHNOLOGY CO., LIMITED",
+        "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B09471X83K",
+        "checkedAt": "2026-12-08T04:27:52.122Z",
         "price": 29.99,
         "currency": "USD",
         "priceStatus": "verified",
@@ -829,6 +859,16 @@
         "listPrice": null,
         "seller": "SHENG YUAN HOME TOOLS LIMITED",
         "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0BFPDKN6R",
+        "checkedAt": "2026-12-08T04:27:52.122Z",
+        "price": 194.9,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "SHENG YUAN HOME TOOLS LIMITED",
+        "stockStatus": "in_stock"
       }
     ],
     "gc-colemoly": [
@@ -1031,6 +1071,16 @@
         "listPrice": null,
         "seller": "Colemoly",
         "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0D62QWN6M",
+        "checkedAt": "2026-12-08T04:27:52.122Z",
+        "price": 24.56,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "Colemoly",
+        "stockStatus": "in_stock"
       }
     ],
     "gc-mebmik": [
@@ -1227,6 +1277,16 @@
       {
         "asin": "B0CQYH6VLH",
         "checkedAt": "2026-12-06T22:23:44.047Z",
+        "price": 9.99,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "HEKALM",
+        "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0CQYH6VLH",
+        "checkedAt": "2026-12-08T04:27:55.979Z",
         "price": 9.99,
         "currency": "USD",
         "priceStatus": "verified",
@@ -1445,6 +1505,16 @@
         "listPrice": 13.99,
         "seller": "HONG LIN",
         "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B08CCT5W77",
+        "checkedAt": "2026-12-08T04:27:55.979Z",
+        "price": 11.99,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": 13.99,
+        "seller": "HONG LIN",
+        "stockStatus": "in_stock"
       }
     ],
     "gc-caja": [
@@ -1657,6 +1727,16 @@
         "listPrice": 52.99,
         "seller": "CREALITY FALCON Official",
         "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0CMXGG8XX",
+        "checkedAt": "2026-12-08T04:27:55.979Z",
+        "price": 45.59,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": 52.99,
+        "seller": "CREALITY FALCON Official",
+        "stockStatus": "in_stock"
       }
     ],
     "gc-ptfe": [
@@ -1863,6 +1943,16 @@
       {
         "asin": "B0DK5CQPP8",
         "checkedAt": "2026-12-06T22:23:44.047Z",
+        "price": 9.99,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "Transourdream",
+        "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0DK5CQPP8",
+        "checkedAt": "2026-12-08T04:27:55.979Z",
         "price": 9.99,
         "currency": "USD",
         "priceStatus": "verified",
@@ -2091,6 +2181,16 @@
         "listPrice": null,
         "seller": "COOLTOOLS",
         "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0FPG8RC3J",
+        "checkedAt": "2026-12-08T04:27:55.979Z",
+        "price": 6.19,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": null,
+        "seller": "COOLTOOLS",
+        "stockStatus": "in_stock"
       }
     ],
     "gc-falcon10": [
@@ -2297,6 +2397,16 @@
       {
         "asin": "B0D9VWCHM8",
         "checkedAt": "2026-12-06T22:23:46.171Z",
+        "price": 169,
+        "currency": "USD",
+        "priceStatus": "verified",
+        "listPrice": 204.99,
+        "seller": "CREALITY FALCON Official",
+        "stockStatus": "in_stock"
+      },
+      {
+        "asin": "B0D9VWCHM8",
+        "checkedAt": "2026-12-08T04:27:58.267Z",
         "price": 169,
         "currency": "USD",
         "priceStatus": "verified",
