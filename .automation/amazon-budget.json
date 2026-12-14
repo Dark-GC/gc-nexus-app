@@ -169,6 +169,15 @@
         "B0D9VWCHM8"
       ],
       "completedAt": "2026-12-13T05:59:30.572Z"
+    },
+    {
+      "day": "2026-12-14",
+      "status": "in_progress",
+      "chargedCredits": 0,
+      "checked": 0,
+      "unavailable": 0,
+      "rejected": 0,
+      "completedBatchKeys": []
     }
   ]
 }
